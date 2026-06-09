@@ -1,0 +1,236 @@
+
+:root {
+    --primary: #002b5c;   
+    --accent: #00d4ff;    
+    --text: #333333;
+    --text-light: #666666;
+    --bg-light: #f8f9fa;
+    --white: #ffffff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+ {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background-color: var(--white);
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bg-alt {
+    background-color: var(--bg-light);
+    padding: 80px 0;
+}
+
+header {
+    background: var(--white);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.logo span { color: var(--accent); }
+
+.foto-perfil-hero {
+    width: 120px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover { color: var(--accent); }
+
+#hero {
+    padding: 120px 0;
+    background: linear-gradient(135deg, #eef2f7 0%, #d1d9e6 100%);
+    text-align: center;
+}
+
+.badge {
+    background: var(--primary);
+    color: var(--white);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+#hero h1 span { color: var(--accent); }
+
+#hero p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    margin-bottom: 35px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-primary, .btn-secondary, .btn-small {
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.btn-small {
+    background: var(--accent);
+    color: var(--primary);
+    padding: 8px 18px;
+}
+
+.btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
+
+/* 5. Seções de Conteúdo */
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+#sobre { padding: 80px 0; }
+
+.sobre-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.sobre-card {
+    background: var(--bg-light);
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 6px solid var(--primary);
+}
+
+.sobre-card.destaque {
+    background: var(--primary);
+    color: var(--white);
+    border-left: none;
+}
+
+.sobre-card.destaque h3 { color: var(--white); }
+
+/* 6. Skills Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+}
+
+.skill-item {
+    background: var(--white);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* 7. Portfolio Grid */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.project-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.project-card:hover { transform: translateY(-10px); }
+
+.link-proj {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 8. Footer */
+footer {
+    background: var(--primary);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.footer-content h3 { color: var(--white); margin-bottom: 10px; }
+
+/* Responsividade (Para Celular) */
+@media (max-width: 768px) {
+    .sobre-content, .portfolio-grid { grid-template-columns: 1fr; }
+    #hero h1 { font-size: 2.2rem; }
+    nav ul { display: none; } }
